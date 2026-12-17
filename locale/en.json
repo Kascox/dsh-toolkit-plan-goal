@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plan goal mode",
+    "description": "Adds an \"Execute as goal\" action to plan review: creates a persistent goal from the plan being reviewed, approves the plan, and lets the goal rounds continue until it completes or needs a human. The existing approve and revise actions stay unchanged.",
+    "detail": "README.md"
+  }
+}

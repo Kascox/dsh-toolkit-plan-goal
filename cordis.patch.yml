@@ -1,0 +1,5 @@
+- insert:
+    - id: toolkit-plan-goal
+      name: 'dsh-toolkit-plan-goal'
+      config:
+        maxGoalRounds: 50
